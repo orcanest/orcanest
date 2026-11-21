@@ -15,4 +15,4 @@ I'm a Linux and networking guy who learns best by building things and breaking t
 
 ## ⚙️ Skills
 
-[![My Skills](https://skillicons.dev/icons?i=linux,debian,redhat,windows,powershell,bash,py,js,ansible,git,github,githubactions,docker,nginx,prometheus,grafana)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,debian,redhat,windows,powershell,bash,py,ansible,git,github,githubactions,docker,nginx,prometheus,grafana)](https://skillicons.dev)
