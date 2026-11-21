@@ -1,19 +1,17 @@
-<!-- <img src="https://user-images.githubusercontent.com/113350806/236842414-18101a37-92f5-4de7-a46d-eeaca6e16cbd.gif"/> -->
+<img width="1584" height="396" alt="linkedin-banner2" src="https://github.com/user-attachments/assets/df5b17f1-a47b-45fb-9d47-c36bb148b188" />
 
-<img width="100%" height="396" alt="linkedin-banner" src="https://github.com/user-attachments/assets/747651e4-1829-40b9-8075-ffa635bada7d" />
 
 
 ## 👋 Hi, I'm Saeid 
 
+• I'm a Linux and networking guy who learns best by building things and breaking them. Most of my time goes into my home lab. I spin up VMs, set up networks, break stuff on purpose, then figure out how to fix it. Lately that's been MikroTik routing and firewalls, Windows Server, and Linux administration, plus Python and Bash scripts to automate the boring parts. I'm also getting into the DevOps side: Git, Docker, Ansible, CI/CD.
 <br>
-• I'm currently learning Frontend Development, with a focus on JavaScript and TypeScript. I'm also exploring React and Next.js, with a strong interest in understanding how things work under the hood rather than just learning how to use them. 
+• I write down what I build on GitHub and here on LinkedIn, mostly the mistakes, since that's where I actually learn something.
 <br>
-• I enjoy diving deep into concepts, experimenting with different approaches, solving problems, and turning ideas into real projects. For me, programming is not just about writing code. It's about understanding the logic behind it, figuring out why things work the way they do, and constantly learning something new.
 <br>
-• I'm always open to learning opportunities, collaborating with other developers, and gaining hands-on experience. 
-<br><br>
+📬 I'm looking for my first role as a junior sysadmin or in IT support. If you're hiring, or you just like talking infrastructure, feel free to message me.
 
 
 ## ⚙️ Skills
 
-[![My Skills](https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwindcss,mui,nodejs,mongodb,linux,git,github,graphql,jest,figma)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,debian,redhat,windows,powershell,bash,py,js,ansible,git,github,githubactions,docker,nginx,prometheus,grafana)](https://skillicons.dev)
