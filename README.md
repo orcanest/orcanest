@@ -1,5 +1,3 @@
-<img width="1584" height="396" alt="linkedin-banner" src="https://github.com/user-attachments/assets/6b033b3c-f20d-4580-9161-cf123c8493ee" />
-
 ## 👋 Hi, I'm Saeid 
 
 I'm a Linux and networking guy who learns best by building things and breaking them. Most of my time goes into my home lab. I spin up VMs, set up networks, break stuff on purpose, then figure out how to fix it. Lately that's been MikroTik routing and firewalls, Windows Server, and Linux administration, plus Python and Bash scripts to automate the boring parts. I'm also getting into the DevOps side: Git, Docker, Ansible, CI/CD.
