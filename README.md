@@ -1,6 +1,4 @@
-<img width="1584" height="396" alt="linkedin-banner2" src="https://github.com/user-attachments/assets/df5b17f1-a47b-45fb-9d47-c36bb148b188" />
-
-
+<img width="1584" height="396" alt="linkedin-banner" src="https://github.com/user-attachments/assets/6b033b3c-f20d-4580-9161-cf123c8493ee" />
 
 ## 👋 Hi, I'm Saeid 
 
